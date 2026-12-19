@@ -18,8 +18,11 @@ cask "cuvant" do
 
   zap trash: [
     "~/Library/Application Support/Cuvant",
+    "~/Library/Caches/com.aaravmaloo.cuvant",
+    "~/Library/HTTPStorages/com.aaravmaloo.cuvant",
     "~/Library/Logs/Cuvant",
-    "~/Library/Preferences/local.cuvant.plist",
+    "~/Library/Preferences/com.aaravmaloo.cuvant.plist",
+    "~/Library/Saved Application State/com.aaravmaloo.cuvant.savedState",
   ]
 
   caveats <<~EOS
