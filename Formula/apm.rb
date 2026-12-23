@@ -2,7 +2,7 @@ class Apm < Formula
   desc "Advanced Password Manager"
   homepage "https://github.com/aaravmaloo/apm"
   url "https://github.com/aaravmaloo/apm/archive/refs/tags/v12.0.0.tar.gz"
-  sha256 "bf31dbcfb32fda66f40e181cbf31e063ff34daaae3059ef5a6809a0c1a47199e"
+  sha256 "3082641d4e14ee0ac8202b0dcae984938aaee73ab37de751a92bfb97426eb485"
   license "GPL-3.0-only"
  
   depends_on "go" => :build
