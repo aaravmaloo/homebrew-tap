@@ -1,5 +1,5 @@
 class Pm < Formula
-  desc "Command-line password manager that keeps your vault in one encrypted file"
+  desc "Command-line package for APM, the Advanced Password Manager"
   homepage "https://apmwebsite.vercel.app"
   # Keep this line: from "linux_arm64" Homebrew would read the version as 64.
   version "12.0.0"
