@@ -5,7 +5,7 @@ cask "apm" do
   url "https://github.com/apms-org/gui/releases/download/v#{version}/APM-#{version}-universal.dmg"
   name "APM"
   desc "Desktop app for APM, the Advanced Password Manager"
-  homepage "https://apmwebsite.vercel.app"
+  homepage "https://apmwebsite.vercel.app/"
 
   livecheck do
     url :url
