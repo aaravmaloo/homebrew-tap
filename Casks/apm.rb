@@ -1,6 +1,6 @@
 cask "apm" do
   version "12.0.0"
-  sha256 "42845b595f78e92f613df0682ddd289c82b1649caa5115f03104b49a928b0669"
+  sha256 "88788ec2890ddeb13ac8b693197cd0e04004c9c62898cb5ec7cfbad31500d6e7"
 
   url "https://github.com/apms-org/gui/releases/download/v#{version}/APM-#{version}-universal.dmg"
   name "APM"
