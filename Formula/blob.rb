@@ -1,8 +1,8 @@
 class Blob < Formula
   desc "Interactive terminal-based note taking and plugin manager"
   homepage "https://github.com/aaravmaloo/blob"
-  url "https://github.com/aaravmaloo/blob/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "cc8201216c019e7d007aa5a34ad348ba4d5fc897e57e9c6c294ad9b4cb6c0af4"
+  url "https://github.com/aaravmaloo/blob/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "c1ed7192b603395d085402c11772c2d3b40a1205bdfb1260597ab0edbee9194d"
   license "GPL-2.0-only"
 
   def install
